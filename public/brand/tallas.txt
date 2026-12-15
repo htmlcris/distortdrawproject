@@ -1,0 +1,14 @@
+### Información confirmada del catálogo textil
+
+Las prendas que DISTORTDRAW ofrecerá inicialmente son:
+
+1. Camiseta de algodón adulto: XS, S, M, L, XL.
+2. Camiseta oversize: S, M, L, XL.
+3. Hoodie adulto: S, M, L, XL.
+4. Hoodie adulto oversize: S, M, L, XL.
+
+Estas categorías y tallas quedan confirmadas como información del catálogo inicial.
+
+No inventes medidas en centímetros. Deja pendiente la incorporación de las tablas de medidas reales del proveedor.
+
+El panel administrativo debe permitir modificar las tallas y medidas disponibles en el futuro sin alterar los pedidos históricos.

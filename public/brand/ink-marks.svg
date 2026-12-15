@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" preserveAspectRatio="none">
+<defs>
+<path id="spark" d="M0 -66 Q1 -5 11 -9L36 -23 15 -4 Q9 1 58 3 Q6 3 6 8L18 32 4 14 Q-1 11 -7 76Q-6 9 -13 11L-37 23 -16 7Q-10 2 -61 -3Q-4 -2 -7 -9L-18 -32 -5 -14Z"/>
+<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.3" fill="#e50914"/></pattern>
+</defs>
+<g fill="url(#dots)"><path d="M0 65h130v88H0zM1310 675h130v88h-130z"/><circle cx="1080" cy="122" r="74"/><circle cx="355" cy="710" r="83"/></g>
+<g fill="#e50914">
+<use href="#spark" transform="translate(1090 133) rotate(14)"/>
+<use href="#spark" transform="translate(1150 91) scale(.36)"/>
+<use href="#spark" transform="translate(356 691) rotate(-9) scale(.92)"/>
+<use href="#spark" transform="translate(288 735) scale(.42)"/>
+</g>
+</svg>

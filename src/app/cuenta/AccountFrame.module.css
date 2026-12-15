@@ -1,0 +1,127 @@
+main:has(> .stage) { display: grid; }
+
+.stage {
+  display: grid;
+  place-items: center;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(36px, 6svh, 72px) 20px;
+  background: var(--background);
+}
+
+.stage::before, .stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.stage::before {
+  background: url('/brand/print-folds.svg') center / 100% 100% no-repeat;
+}
+
+.stage::after {
+  background: url('/brand/ink-marks.svg') center / 100% 100% no-repeat;
+}
+
+.panel {
+  width: min(100%, 448px);
+  min-width: 0;
+  padding: 20px clamp(22px, 4vw, 38px) 30px;
+  border: 1px solid color-mix(in srgb, var(--foreground) 19%, transparent);
+  border-radius: var(--radius-panel);
+  background: color-mix(in srgb, var(--card-bg) 94%, transparent);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 70px rgb(0 0 0 / 16%);
+}
+
+.panel a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: color 160ms ease;
+}
+
+.panel .back {
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.back svg { transition: transform 180ms ease; }
+.back:hover svg { transform: translateX(-3px); }
+.panel a:hover { color: var(--accent-red-text); }
+
+.panel h1 {
+  font: 400 clamp(36px, 9vw, 50px)/1.12 var(--poster);
+  text-transform: uppercase;
+  letter-spacing: -.015em;
+  overflow-wrap: anywhere;
+}
+
+.panel h1 span { color: var(--accent-red); }
+.intro { margin: 12px 0 26px; font-size: 15px; line-height: 1.5; color: var(--text-secondary); }
+
+.panel form label > span:first-child {
+  color: var(--text-secondary);
+  font: 600 14px var(--font-body);
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.panel form input {
+  background: var(--surface-inset);
+  border-color: color-mix(in srgb, var(--foreground) 26%, transparent);
+  font-size: 16px;
+  min-height: 48px;
+}
+
+.panel form button {
+  font: 700 18px var(--font-display);
+  letter-spacing: .045em;
+  min-height: 50px;
+  transition: background-color 160ms ease, transform 150ms ease;
+}
+
+.panel form button:active { transform: scale(.985); }
+.panel .links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 12px;
+  margin-top: 22px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-muted);
+}
+.links a:last-child { color: var(--text-secondary); }
+
+@media (max-width: 760px) {
+  .stage { padding: 58px 16px; }
+  .stage::before { background-size: 125% 100%; }
+  .stage::after {
+    background-image: url('/brand/ink-marks.svg'), url('/brand/ink-marks.svg');
+    background-position: center top, center bottom;
+    background-size: 100% 224px;
+  }
+  .panel { padding-block: 12px 22px; }
+  .panel .back { margin-bottom: 10px; }
+  .panel .links { justify-content: center; }
+  .intro { margin: 8px 0 18px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .back:hover svg, .panel form button:active { transform: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .panel { animation: arrive 320ms ease-out; }
+  @keyframes arrive {
+    from { transform: translateY(8px); opacity: .65; }
+  }
+}

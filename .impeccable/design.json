@@ -1,0 +1,725 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T04:54:12.201Z",
+  "title": "Design System: DISTORTDRAW STUDIO",
+  "extensions": {
+    "colorMeta": {
+      "background": {
+        "role": "neutral",
+        "displayName": "Negro tinta",
+        "canonical": "#0a0a0a",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#181818",
+          "#272727",
+          "#3c3c3c",
+          "#555555",
+          "#777777",
+          "#aaaaaa",
+          "#ffffff"
+        ]
+      },
+      "foreground": {
+        "role": "neutral",
+        "displayName": "Blanco",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#181818",
+          "#272727",
+          "#3c3c3c",
+          "#555555",
+          "#777777",
+          "#aaaaaa",
+          "#ffffff"
+        ]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Rojo de acción",
+        "canonical": "#e50914",
+        "tonalRamp": [
+          "#260204",
+          "#4c050a",
+          "#73070f",
+          "#990a13",
+          "#b80b15",
+          "#d60d18",
+          "#f52a34",
+          "#ffb8bc"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Rojo de interacción",
+        "canonical": "#b80710",
+        "tonalRamp": [
+          "#260204",
+          "#4c050a",
+          "#73070f",
+          "#990a13",
+          "#b80710",
+          "#d60d18",
+          "#f52a34",
+          "#ffb8bc"
+        ]
+      },
+      "primary-text": {
+        "role": "primary",
+        "displayName": "Rojo de lectura",
+        "canonical": "#ff5c63",
+        "tonalRamp": [
+          "#260204",
+          "#4c050a",
+          "#73070f",
+          "#990a13",
+          "#b80b15",
+          "#d60d18",
+          "#ff5c63",
+          "#ffe5e6"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "#111111",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#111111",
+          "#1c1c1c",
+          "#292929",
+          "#3c3c3c",
+          "#555555",
+          "#777777",
+          "#ffffff"
+        ]
+      },
+      "surface-raised": {
+        "role": "neutral",
+        "displayName": "Panel alto",
+        "canonical": "#151515",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#151515",
+          "#202020",
+          "#2e2e2e",
+          "#424242",
+          "#5c5c5c",
+          "#818181",
+          "#ffffff"
+        ]
+      },
+      "surface-inset": {
+        "role": "neutral",
+        "displayName": "Negro inset",
+        "canonical": "#080808",
+        "tonalRamp": [
+          "#080808",
+          "#151515",
+          "#242424",
+          "#373737",
+          "#4d4d4d",
+          "#6b6b6b",
+          "#929292",
+          "#ffffff"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Borde humo",
+        "canonical": "#292929",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#191919",
+          "#292929",
+          "#3a3a3a",
+          "#505050",
+          "#6c6c6c",
+          "#929292",
+          "#ffffff"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Texto secundario",
+        "canonical": "#aaa7a7",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1b1b1b",
+          "#303030",
+          "#494949",
+          "#666666",
+          "#858585",
+          "#aaa7a7",
+          "#ffffff"
+        ]
+      },
+      "text-secondary": {
+        "role": "neutral",
+        "displayName": "Texto de navegación",
+        "canonical": "#c8c5c5",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1b1b1b",
+          "#303030",
+          "#494949",
+          "#666666",
+          "#858585",
+          "#c8c5c5",
+          "#ffffff"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Foco",
+        "canonical": "#ff434a",
+        "tonalRamp": [
+          "#260204",
+          "#4c050a",
+          "#73070f",
+          "#990a13",
+          "#b80b15",
+          "#d60d18",
+          "#ff434a",
+          "#ffe5e6"
+        ]
+      },
+      "modal-backdrop": {
+        "role": "neutral",
+        "displayName": "Fondo modal",
+        "canonical": "rgb(0 0 0 / 76%)",
+        "tonalRamp": [
+          "#000000",
+          "#111111",
+          "#222222",
+          "#333333",
+          "#555555",
+          "#777777",
+          "#aaaaaa",
+          "#ffffff"
+        ]
+      },
+      "notice-text": {
+        "role": "primary",
+        "displayName": "Texto de aviso",
+        "canonical": "#f2d8a7",
+        "tonalRamp": [
+          "#211a0c",
+          "#3b2f19",
+          "#5b4725",
+          "#806332",
+          "#a58042",
+          "#c5a463",
+          "#f2d8a7",
+          "#fff4df"
+        ]
+      },
+      "notice-bg": {
+        "role": "neutral",
+        "displayName": "Fondo de aviso",
+        "canonical": "#211a0c",
+        "tonalRamp": [
+          "#080705",
+          "#211a0c",
+          "#352a15",
+          "#4c3d1f",
+          "#66532b",
+          "#8a703b",
+          "#b19455",
+          "#f2d8a7"
+        ]
+      },
+      "notice-border": {
+        "role": "primary",
+        "displayName": "Borde de aviso",
+        "canonical": "#b48537",
+        "tonalRamp": [
+          "#211a0c",
+          "#49361a",
+          "#745626",
+          "#9b7330",
+          "#b48537",
+          "#c99b4d",
+          "#e1bb76",
+          "#fff4df"
+        ]
+      },
+      "garment-white": {
+        "role": "neutral",
+        "displayName": "Muestra de prenda blanca",
+        "canonical": "#f1f0ed",
+        "tonalRamp": [
+          "#111111",
+          "#292929",
+          "#454545",
+          "#666666",
+          "#888888",
+          "#b6b4b0",
+          "#d7d6d2",
+          "#f1f0ed"
+        ]
+      },
+      "garment-beige": {
+        "role": "neutral",
+        "displayName": "Muestra de prenda beige",
+        "canonical": "#c9b89d",
+        "tonalRamp": [
+          "#211a0c",
+          "#403725",
+          "#62543b",
+          "#82704d",
+          "#a08a62",
+          "#b6a17c",
+          "#c9b89d",
+          "#f4ebdc"
+        ]
+      },
+      "garment-beige-border": {
+        "role": "neutral",
+        "displayName": "Borde de muestra beige",
+        "canonical": "#9e907c",
+        "tonalRamp": [
+          "#211a0c",
+          "#383127",
+          "#52483a",
+          "#6e604d",
+          "#84735b",
+          "#9e907c",
+          "#c2b5a3",
+          "#f4ebdc"
+        ]
+      },
+      "light-background": {
+        "role": "neutral",
+        "displayName": "Fondo claro",
+        "canonical": "#f6f5f1",
+        "tonalRamp": [
+          "#262625",
+          "#41403f",
+          "#5c5c59",
+          "#7a7976",
+          "#999996",
+          "#b7b7b5",
+          "#d8d7d6",
+          "#f2f2f2"
+        ]
+      },
+      "light-foreground": {
+        "role": "neutral",
+        "displayName": "Tinta sobre claro",
+        "canonical": "#101010",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#5b5b5b",
+          "#787878",
+          "#989898",
+          "#b6b6b6",
+          "#d7d7d7",
+          "#f2f2f2"
+        ]
+      },
+      "light-inset": {
+        "role": "neutral",
+        "displayName": "Plano interior claro",
+        "canonical": "#eae9e5",
+        "tonalRamp": [
+          "#262625",
+          "#41403f",
+          "#5c5c59",
+          "#7a7976",
+          "#999996",
+          "#b7b7b5",
+          "#d8d7d6",
+          "#f2f2f2"
+        ]
+      },
+      "light-border": {
+        "role": "neutral",
+        "displayName": "Borde claro",
+        "canonical": "#cccac5",
+        "tonalRamp": [
+          "#272625",
+          "#41403e",
+          "#5d5c58",
+          "#7a7975",
+          "#9a9995",
+          "#b8b7b4",
+          "#d8d7d6",
+          "#f2f2f2"
+        ]
+      },
+      "light-secondary": {
+        "role": "neutral",
+        "displayName": "Texto secundario claro",
+        "canonical": "#363432",
+        "tonalRamp": [
+          "#262626",
+          "#41403f",
+          "#5c5b5a",
+          "#7a7876",
+          "#999897",
+          "#b7b6b5",
+          "#d8d7d6",
+          "#f2f2f2"
+        ]
+      },
+      "light-muted": {
+        "role": "neutral",
+        "displayName": "Texto auxiliar claro",
+        "canonical": "#595754",
+        "tonalRamp": [
+          "#272625",
+          "#41403f",
+          "#5c5b59",
+          "#7a7876",
+          "#9a9896",
+          "#b7b6b5",
+          "#d8d7d6",
+          "#f2f2f2"
+        ]
+      },
+      "light-focus": {
+        "role": "neutral",
+        "displayName": "Foco sobre claro",
+        "canonical": "#be0712",
+        "tonalRamp": [
+          "#41171a",
+          "#752328",
+          "#a73239",
+          "#da424b",
+          "#eb6b72",
+          "#f1969b",
+          "#f7c6c9",
+          "#feeced"
+        ]
+      },
+      "light-warning": {
+        "role": "neutral",
+        "displayName": "Aviso sobre claro",
+        "canonical": "#79430c",
+        "tonalRamp": [
+          "#322619",
+          "#584027",
+          "#7e5b38",
+          "#a5784b",
+          "#be9872",
+          "#d1b69b",
+          "#e6d7c8",
+          "#f7f2ed"
+        ]
+      },
+      "light-success": {
+        "role": "neutral",
+        "displayName": "Éxito sobre claro",
+        "canonical": "#086344",
+        "tonalRamp": [
+          "#1a2f28",
+          "#295244",
+          "#3b7561",
+          "#4e9a80",
+          "#75b49f",
+          "#9dcabb",
+          "#c9e2da",
+          "#edf6f3"
+        ]
+      },
+      "light-error": {
+        "role": "neutral",
+        "displayName": "Error sobre claro",
+        "canonical": "#a60710",
+        "tonalRamp": [
+          "#3e191b",
+          "#6e272b",
+          "#9d373d",
+          "#cd4a51",
+          "#e07177",
+          "#ea9a9f",
+          "#f3c8ca",
+          "#fceced"
+        ]
+      },
+      "swatch-black": {
+        "role": "neutral",
+        "displayName": "Negro profundo",
+        "canonical": "#121212",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#5b5b5b",
+          "#787878",
+          "#989898",
+          "#b6b6b6",
+          "#d7d7d7",
+          "#f2f2f2"
+        ]
+      },
+      "swatch-white": {
+        "role": "neutral",
+        "displayName": "Blanco de prenda",
+        "canonical": "#f5f5f5",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#5b5b5b",
+          "#787878",
+          "#989898",
+          "#b6b6b6",
+          "#d7d7d7",
+          "#f2f2f2"
+        ]
+      },
+      "swatch-beige": {
+        "role": "neutral",
+        "displayName": "Beige tierra",
+        "canonical": "#d2b48c",
+        "tonalRamp": [
+          "#2e271e",
+          "#4f4230",
+          "#705d44",
+          "#947b5a",
+          "#af9a7e",
+          "#c7b8a4",
+          "#e0d8cd",
+          "#f5f2ee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Portada",
+        "purpose": "Titular principal de inicio."
+      },
+      "display-mobile": {
+        "displayName": "Portada móvil",
+        "purpose": "Titular de inicio hasta 760 px."
+      },
+      "headline": {
+        "displayName": "Proceso",
+        "purpose": "Título de los pasos de compra."
+      },
+      "headline-mobile": {
+        "displayName": "Proceso móvil",
+        "purpose": "Pasos de compra en móvil."
+      },
+      "product-title": {
+        "displayName": "Producto",
+        "purpose": "Nombre en la ruta de producto."
+      },
+      "body": {
+        "displayName": "Texto de lectura",
+        "purpose": "Párrafos y contenido de compra."
+      },
+      "body-small": {
+        "displayName": "Texto compacto",
+        "purpose": "Textos auxiliares de interfaz."
+      },
+      "body-medium": {
+        "displayName": "Texto editorial",
+        "purpose": "Descripciones y apoyo editorial."
+      },
+      "subtitle": {
+        "displayName": "Subtítulo",
+        "purpose": "Nombres de pasos y títulos auxiliares."
+      },
+      "card-title": {
+        "displayName": "Título de tarjeta",
+        "purpose": "Nombres de productos en la colección."
+      },
+      "label": {
+        "displayName": "Etiqueta condensada",
+        "purpose": "Acciones, navegación y etiquetas breves."
+      },
+      "mono": {
+        "displayName": "Etiqueta monoespaciada",
+        "purpose": "Cantidades, códigos y datos compactos."
+      },
+      "micro": {
+        "displayName": "Microetiqueta",
+        "purpose": "Metadatos muy breves de 10px."
+      },
+      "caption": {
+        "displayName": "Texto auxiliar",
+        "purpose": "Descripciones compactas de 11px."
+      },
+      "meta": {
+        "displayName": "Metadato",
+        "purpose": "Cifras, navegación auxiliar y etiquetas de tarjeta de 12px."
+      },
+      "poster": {
+        "displayName": "Catálogo",
+        "purpose": "Título de la lista de diseños."
+      },
+      "purchase-title": {
+        "displayName": "Compra rápida",
+        "purpose": "Nombre del diseño en el diálogo."
+      },
+      "mobile-brand": {
+        "displayName": "Marca móvil",
+        "purpose": "Enlace de inicio en la cabecera móvil."
+      },
+      "account-title": {
+        "displayName": "Cuenta",
+        "purpose": "Acceso, registro y recuperación."
+      },
+      "action": {
+        "displayName": "Acciones",
+        "purpose": "Botones de portada y enlaces principales."
+      }
+    },
+    "shadows": [
+      {
+        "name": "account",
+        "value": "0 20px 70px rgb(0 0 0 / 16%)",
+        "purpose": "Separa el formulario del patrón."
+      },
+      {
+        "name": "cart",
+        "value": "0 25px 50px -12px rgb(0 0 0 / 25%)",
+        "purpose": "Panel lateral del carrito, shadow-2xl."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Salida de controles y paneles."
+      },
+      {
+        "name": "intro",
+        "value": "820ms",
+        "purpose": "Apertura y recarga."
+      },
+      {
+        "name": "return",
+        "value": "220ms",
+        "purpose": "Trazo al volver al inicio."
+      },
+      {
+        "name": "pending-delay",
+        "value": "120ms",
+        "purpose": "Espera del indicador de navegación."
+      },
+      {
+        "name": "control",
+        "value": "160ms",
+        "purpose": "Respuesta de controles."
+      },
+      {
+        "name": "garment",
+        "value": "240ms",
+        "purpose": "Acercamiento de la prenda."
+      },
+      {
+        "name": "purchase",
+        "value": "320ms",
+        "purpose": "Apertura de compra rápida."
+      },
+      {
+        "name": "cart",
+        "value": "240ms",
+        "purpose": "Entrada del carrito."
+      },
+      {
+        "name": "account",
+        "value": "320ms",
+        "purpose": "Entrada del formulario."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "380px"
+      },
+      {
+        "name": "footer",
+        "value": "700px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "filters",
+        "value": "1080px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Acción principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acceso al catálogo.",
+      "html": "<button class=\"ds-primary\">Ver catálogo</button>",
+      "css": ".ds-primary{min-height:54px;padding:0 26px;border:0;background:#e50914;color:white;font:600 18px \"Barlow Condensed\",sans-serif;letter-spacing:.035em;text-transform:uppercase;cursor:pointer}.ds-primary:hover{background:#b80710} .ds-primary:focus-visible{outline:2px solid #ff434a;outline-offset:3px} .ds-primary:active{opacity:.86}"
+    },
+    {
+      "name": "Búsqueda",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "Búsqueda de diseños.",
+      "html": "<label class=\"ds-find\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg><input class=\"ds-search\" type=\"search\" aria-label=\"Buscar diseños\" placeholder=\"Buscar diseños\"></label>",
+      "css": ".ds-find{display:block;position:relative;color:#aaa7a7}.ds-find svg{position:absolute;left:16px;top:16px;width:18px}.ds-search{width:100%;box-sizing:border-box;height:50px;padding:0 14px 0 44px;background:#111;color:white;border:1px solid #292929;font:16px system-ui}.ds-search:hover{border-color:#595754}.ds-search::placeholder{color:#aaa7a7} .ds-search:focus-visible{outline:2px solid #ff434a;outline-offset:3px} .ds-search:active{opacity:.86}"
+    },
+    {
+      "name": "Navegación",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Enlaces de escritorio.",
+      "html": "<nav class=\"ds-nav\"><a href=\"/catalogo\" aria-current=\"page\">Catálogo</a><a href=\"/nosotros\">El estudio</a><a href=\"/rastreo\">Rastreo</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:20px;background:#0a0a0a;min-height:78px}.ds-nav a{font:600 18px \"Barlow Condensed\",sans-serif;line-height:44px;text-transform:uppercase;color:#c8c5c5;text-decoration:none}.ds-nav a:hover,.ds-nav a[aria-current]{color:white;text-decoration:underline 2px #e50914;text-underline-offset:7px} .ds-nav a:focus-visible{outline:2px solid #ff434a;outline-offset:3px} .ds-nav a:active{opacity:.86}"
+    },
+    {
+      "name": "Tarjeta de producto",
+      "kind": "card",
+      "refersTo": "product-card",
+      "description": "Nombre bajo la fotografía de la prenda.",
+      "html": "<a class=\"ds-product\" href=\"/catalogo\">Ojo del Tiempo</a>",
+      "css": ".ds-product{display:block;text-align:center;padding:14px 8px;font:600 clamp(21px,1.6vw,26px)/1.15 \"Barlow Condensed\",sans-serif;background:#0a0a0a;color:white;text-decoration:none}.ds-product:hover{text-decoration:underline;text-underline-offset:5px} .ds-product:focus-visible{outline:2px solid #ff434a;outline-offset:3px} .ds-product:active{opacity:.86}"
+    },
+    {
+      "name": "Selección de color",
+      "kind": "chip",
+      "description": "Tono elegido en la compra rápida.",
+      "html": "<button class=\"ds-color\" aria-pressed=\"true\"><span></span>Negro</button>",
+      "css": ".ds-color{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;min-height:44px;border:1px solid #e50914;background:#1a0a0a;color:white;font:500 12px system-ui}.ds-color span{width:16px;height:16px;box-sizing:border-box;border:1px solid #404040;border-radius:50%;background:#121212}.ds-color:hover{color:#ff5c63} .ds-color:focus-visible{outline:2px solid #ff434a;outline-offset:3px} .ds-color:active{opacity:.86}"
+    },
+    {
+      "name": "Carrito",
+      "kind": "custom",
+      "description": "Panel de compra con enlace al catálogo.",
+      "html": "<section class=\"ds-cart\" aria-label=\"Carrito\"><strong>Carrito</strong><a href=\"/catalogo\">Ver diseños</a></section>",
+      "css": ".ds-cart{display:grid;gap:16px;padding:24px;box-sizing:border-box;width:min(100%,448px);background:#0e0e0e;color:white;font:700 14px system-ui;text-transform:uppercase}.ds-cart a{background:#e50914;color:white;line-height:44px;text-align:center;text-decoration:none}.ds-cart a:hover{background:#b80710} .ds-cart a:focus-visible{outline:2px solid #ff434a;outline-offset:3px} .ds-cart a:active{opacity:.86}"
+    },
+    {
+      "name": "Correo de cuenta",
+      "kind": "input",
+      "refersTo": "account-input",
+      "description": "Campo compartido por acceso y recuperación.",
+      "html": "<label class=\"ds-account\">Correo electrónico<input type=\"email\" autocomplete=\"email\" placeholder=\"nombre@dominio.com\"></label>",
+      "css": ".ds-account{display:grid;gap:8px;color:#c8c5c5;background:#111;padding:16px;font:600 14px system-ui}.ds-account input{min-width:0;min-height:48px;box-sizing:border-box;border:1px solid #494949;border-radius:2px;background:#080808;color:white;padding:0 16px;font:16px system-ui}.ds-account input:hover{border-color:#aaa7a7}.ds-account input::placeholder{color:#aaa7a7} .ds-account input:focus-visible{outline:2px solid #ff434a;outline-offset:3px} .ds-account input:active{opacity:.86}"
+    }
+  ],
+  "narrative": {
+    "northStar": "El archivo gráfico nocturno",
+    "overview": "La tienda presenta prendas como piezas de una colección gráfica de autor. El negro y los planos de tinta dan contexto a las ilustraciones originales; el rojo señala decisiones, disponibilidad e interacción. La composición editorial da prioridad a la obra y deja que la información comercial acompañe la compra con claridad.\n\nLa identidad se mantiene directa, de alto contraste y sin adornos que compitan con el arte. Las ilustraciones y el logotipo originales conservan su forma y tratamiento. La interfaz evita ornamentos de plantilla, efectos de distorsión añadidos a las obras y señales de navegación que no correspondan a un control real.",
+    "keyCharacteristics": [
+      "Negro tinta, blanco y rojo como sistema cromático de marca.",
+      "Titulares condensados; texto de lectura en sistema sans serif.",
+      "Planos casi negros y bordes discretos para enmarcar las prendas."
+    ],
+    "rules": [],
+    "dos": [
+      "Do conservar #0a0a0a, #ffffff y #e50914 como base de marca.",
+      "Do mostrar las ilustraciones de autor sin reinterpretarlas ni aplicarles filtros.",
+      "Do mantener contornos de foco visibles y objetivos táctiles de al menos 44px.",
+      "Do usar #ff5c63 para acentos rojos pequeños sobre superficies oscuras y #e50914 para acciones y titulares grandes."
+    ],
+    "donts": [
+      "Don't añadir gradientes, sombras luminosas o adornos que resten atención a las prendas.",
+      "Don't redibujar ni distorsionar el logotipo o las ilustraciones originales.",
+      "Don't usar el rojo como texto auxiliar pequeño sobre fondo oscuro si no alcanza contraste legible."
+    ]
+  }
+}
